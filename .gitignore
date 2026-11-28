@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Original 2013 MATLAB code: kept locally, not published
+matlab_original/
+
+# Outputs written by the examples / CLI
+example_*.xlsx
+example_*.html
+results*.xlsx
+fit*.xlsx
+sweep*.xlsx
+*.pkl
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
